@@ -28,7 +28,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libE57Format<span id="projectnumber">&#160;3.4.0</span>
+   <div id="projectname">libE57Format<span id="projectnumber">&#160;3.5.0</span>
    </div>
    <div id="projectbrief">C++ library for reading &amp; writing the E57 file format for point cloud data</div>
   </td>
@@ -192,7 +192,7 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:a2cf044fb82dbf6af9b1c82f8c25015f7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Indicates that the PointRecord sphericalRange field is active.  <br /></td></tr>
 <tr class="memitem:a8ad1c38b458b455ce1e5c8344213fc10" id="r_a8ad1c38b458b455ce1e5c8344213fc10"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a8ad1c38b458b455ce1e5c8344213fc10">timeMaximum</a> = DOUBLE_MAX</td></tr>
 <tr class="memitem:a21cded6697c2a9bd8af9c75d6b78a168" id="r_a21cded6697c2a9bd8af9c75d6b78a168"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a21cded6697c2a9bd8af9c75d6b78a168">timeMinimum</a> = DOUBLE_MIN</td></tr>
-<tr class="memdesc:a21cded6697c2a9bd8af9c75d6b78a168"><td class="mdescLeft">&#160;</td><td class="mdescRight">Indicates that the PointRecord <em class="arg">timeStamp</em> fields should be configured with this minimum value e.g. E57_UINT32_MIN, E57_DOUBLE_MIN or E57_DOUBLE_MIN.  <br /></td></tr>
+<tr class="memdesc:a21cded6697c2a9bd8af9c75d6b78a168"><td class="mdescLeft">&#160;</td><td class="mdescRight">Indicates that the PointRecord <em class="arg">timeStamp</em> fields should be configured with this minimum value.  <br /></td></tr>
 <tr class="memitem:aa5523b82f0e91f82b2aa3b8535e7229d" id="r_aa5523b82f0e91f82b2aa3b8535e7229d"><td class="memItemLeft"><a class="el" href="../../dc/d1c/namespacee57.html#a7f668c364b60b220520f3d4a7f618f67">NumericalNodeType</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa5523b82f0e91f82b2aa3b8535e7229d">timeNodeType</a> = <a class="el" href="../../dc/d1c/namespacee57.html#a7f668c364b60b220520f3d4a7f618f67a22ae0e2b89e5e3d477f988cc36d3272b">NumericalNodeType::Float</a></td></tr>
 <tr class="memdesc:aa5523b82f0e91f82b2aa3b8535e7229d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Controls the type of <a class="el" href="../../d8/d52/classe57_1_1_node.html" title="Generic handle to any of the 8 types of E57 element objects.">Node</a> used for the PointRecord time fields.  <br /></td></tr>
 <tr class="memitem:ab0186083adf70306831c35bb431fc909" id="r_ab0186083adf70306831c35bb431fc909"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#ab0186083adf70306831c35bb431fc909">timeScale</a> = 0.0</td></tr>
@@ -216,7 +216,8 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Indicates that the PointRecord angle fields should be configured with this maximum value e.g. E57_FLOAT_MAX or E57_DOUBLE_MAX. </p>
-<p>If using a <a class="el" href="../../d4/d6f/classe57_1_1_scaled_integer_node.html" title="An E57 element encoding a fixed point number.">ScaledIntegerNode</a> then this needs to be a maximum angle value. </p>
+<p>If using a <a class="el" href="../../d4/d6f/classe57_1_1_scaled_integer_node.html" title="An E57 element encoding a fixed point number.">ScaledIntegerNode</a> then this needs to be a maximum angle value.</p>
+<dl class="deprecated"><dt><b><a class="el" href="../../da/d58/deprecated.html#_deprecated000095">Deprecated</a></b></dt><dd>Will be removed in 4.0. This field is superceded by the more fine-grained sphericalBounds on <a class="el" href="../../da/d40/structe57_1_1_data3_d.html" title="Stores the top-level information for a single lidar scan.">Data3D</a>. </dd></dl>
 
 </div>
 </div>
@@ -233,7 +234,8 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Indicates that the PointRecord angle fields should be configured with this minimum value E57_FLOAT_MIN or E57_DOUBLE_MIN. </p>
-<p>If using a <a class="el" href="../../d4/d6f/classe57_1_1_scaled_integer_node.html" title="An E57 element encoding a fixed point number.">ScaledIntegerNode</a> then this needs to be a minimum angle value. </p>
+<p>If using a <a class="el" href="../../d4/d6f/classe57_1_1_scaled_integer_node.html" title="An E57 element encoding a fixed point number.">ScaledIntegerNode</a> then this needs to be a minimum angle value.</p>
+<dl class="deprecated"><dt><b><a class="el" href="../../da/d58/deprecated.html#_deprecated000093">Deprecated</a></b></dt><dd>Will be removed in 4.0. This field is superceded by the more fine-grained sphericalBounds on <a class="el" href="../../da/d40/structe57_1_1_data3_d.html" title="Stores the top-level information for a single lidar scan.">Data3D</a>. </dd></dl>
 
 </div>
 </div>
@@ -573,7 +575,8 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Indicates that the PointRecord cartesian and range fields should be configured with this maximum value e.g. E57_FLOAT_MAX or E57_DOUBLE_MAX. </p>
-<p>If using a <a class="el" href="../../d4/d6f/classe57_1_1_scaled_integer_node.html" title="An E57 element encoding a fixed point number.">ScaledIntegerNode</a> then this needs to be a maximum range value. </p>
+<p>If using a <a class="el" href="../../d4/d6f/classe57_1_1_scaled_integer_node.html" title="An E57 element encoding a fixed point number.">ScaledIntegerNode</a> then this needs to be a maximum range value.</p>
+<dl class="deprecated"><dt><b><a class="el" href="../../da/d58/deprecated.html#_deprecated000088">Deprecated</a></b></dt><dd>Will be removed in 4.0. This field is superceded by the more fine-grained cartesianBounds or sphericalBounds.rangeMaximum on <a class="el" href="../../da/d40/structe57_1_1_data3_d.html" title="Stores the top-level information for a single lidar scan.">Data3D</a>. </dd></dl>
 
 </div>
 </div>
@@ -590,7 +593,8 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Indicates that the PointRecord cartesian and range fields should be configured with this minimum value e.g. E57_FLOAT_MIN or E57_DOUBLE_MIN. </p>
-<p>If using a <a class="el" href="../../d4/d6f/classe57_1_1_scaled_integer_node.html" title="An E57 element encoding a fixed point number.">ScaledIntegerNode</a> then this needs to be a minimum range value. </p>
+<p>If using a <a class="el" href="../../d4/d6f/classe57_1_1_scaled_integer_node.html" title="An E57 element encoding a fixed point number.">ScaledIntegerNode</a> then this needs to be a minimum range value.</p>
+<dl class="deprecated"><dt><b><a class="el" href="../../da/d58/deprecated.html#_deprecated000084">Deprecated</a></b></dt><dd>Will be removed in 4.0. This field is superceded by the more fine-grained cartesianBounds or sphericalBounds.rangeMinimum on <a class="el" href="../../da/d40/structe57_1_1_data3_d.html" title="Stores the top-level information for a single lidar scan.">Data3D</a>. </dd></dl>
 
 </div>
 </div>
@@ -781,7 +785,8 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Indicates that the PointRecord <em class="arg">timeStamp</em> fields should be configured with this maximum value. e.g. E57_UINT32_MAX, E57_DOUBLE_MAX or E57_DOUBLE_MAX. </p>
+<p>Indicates that the PointRecord <em class="arg">timeStamp</em> fields should be configured with this maximum value.</p>
+<p>If using a <a class="el" href="../../d4/d6f/classe57_1_1_scaled_integer_node.html" title="An E57 element encoding a fixed point number.">ScaledIntegerNode</a> and this is left as the default, it will be filled in based on the data. </p>
 
 </div>
 </div>
@@ -797,8 +802,8 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Indicates that the PointRecord <em class="arg">timeStamp</em> fields should be configured with this minimum value e.g. E57_UINT32_MIN, E57_DOUBLE_MIN or E57_DOUBLE_MIN. </p>
-<p>If using a <a class="el" href="../../d4/d6f/classe57_1_1_scaled_integer_node.html" title="An E57 element encoding a fixed point number.">ScaledIntegerNode</a> then this needs to be a minimum time value. </p>
+<p>Indicates that the PointRecord <em class="arg">timeStamp</em> fields should be configured with this minimum value. </p>
+<p>If using a <a class="el" href="../../d4/d6f/classe57_1_1_scaled_integer_node.html" title="An E57 element encoding a fixed point number.">ScaledIntegerNode</a> and this is left as the default, it will be filled in based on the data. </p>
 
 </div>
 </div>

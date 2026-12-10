@@ -122,6 +122,7 @@ var namespacee57 =
       [ "ErrorPathNameMalformed", "dc/d1c/namespacee57.html#a77d3e5c151623b81b466776db16d94e4aa56aa62f7bafa341332f0d47f90c6ac5", null ],
       [ "ErrorPathNameExtensionNotRegistered", "dc/d1c/namespacee57.html#a77d3e5c151623b81b466776db16d94e4aa279b8d73ea3fa3294da0fb9897b1d12", null ],
       [ "ErrorBadInputDataSize", "dc/d1c/namespacee57.html#a77d3e5c151623b81b466776db16d94e4a805af922d5b4bc909752d706ae387898", null ],
+      [ "ErrorInvalidImage2DValue", "dc/d1c/namespacee57.html#a77d3e5c151623b81b466776db16d94e4adf562159ba9cf8db8abd82faa41515fc", null ],
       [ "E57_SUCCESS", "dc/d1c/namespacee57.html#a77d3e5c151623b81b466776db16d94e4a1886bb3c583bb541192fe48b75501ba0", null ],
       [ "E57_ERROR_BAD_CV_HEADER", "dc/d1c/namespacee57.html#a77d3e5c151623b81b466776db16d94e4ac3f1ab8058295360fd0dbd28c374562f", null ],
       [ "E57_ERROR_BAD_CV_PACKET", "dc/d1c/namespacee57.html#a77d3e5c151623b81b466776db16d94e4a7693a77a246e119e073bd7a07c66a2c9", null ],

@@ -29,17 +29,17 @@ var NAVTREE =
       [ "How do I get a copy of the source?", "index.html#autotoc_md0", null ],
       [ "How can I get help?", "index.html#autotoc_md1", null ],
       [ "How can I help?", "index.html#autotoc_md2", null ],
-      [ "Why Fork?", "d3/d3f/fork.html#autotoc_md3", null ]
+      [ "Why Fork?", "d3/d3f/fork.html#autotoc_md9", null ]
     ] ],
     [ "ASTM Standard", "de/dd9/astm.html", [
-      [ "Do I need to get the ASTM standard?", "de/dd9/astm.html#autotoc_md8", null ],
-      [ "Is the E57 format XML?", "de/dd9/astm.html#autotoc_md9", null ]
+      [ "Do I need to get the ASTM standard?", "de/dd9/astm.html#autotoc_md3", null ],
+      [ "Is the E57 format XML?", "de/dd9/astm.html#autotoc_md4", null ]
     ] ],
     [ "Library Design", "db/db9/design.html", [
-      [ "The API objects", "db/db9/design.html#autotoc_md4", null ],
-      [ "Set-once design", "db/db9/design.html#autotoc_md5", null ],
-      [ "Handle semantics", "db/db9/design.html#autotoc_md6", null ],
-      [ "No default constructors", "db/db9/design.html#autotoc_md7", null ]
+      [ "The API objects", "db/db9/design.html#autotoc_md5", null ],
+      [ "Set-once design", "db/db9/design.html#autotoc_md6", null ],
+      [ "Handle semantics", "db/db9/design.html#autotoc_md7", null ],
+      [ "No default constructors", "db/db9/design.html#autotoc_md8", null ]
     ] ],
     [ "Copyright", "d1/d67/copyright.html", null ],
     [ "Deprecated List", "da/d58/deprecated.html", null ],
@@ -78,11 +78,11 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "annotated.html",
-"d5/de9/classe57_1_1_structure_node.html#a07690aba5a69b679343b648b62d949c6",
-"d9/d2d/structe57_1_1_spherical_representation.html#a0f666fa4e0b103dc876da74ac5de5ebd",
-"dc/d1c/namespacee57.html#a77d3e5c151623b81b466776db16d94e4a0872bf9b1697653e08894a4398ff20e9",
-"dc/d25/structe57_1_1_point_standardized_fields_available.html#ae77f48e20e1c8828c6f4b306690d1261",
-"df/d39/classe57_1_1_source_dest_buffer.html#a11b10988c509d71866fdd939f0c37727"
+"d4/df0/classe57_1_1_compressed_vector_reader.html#ab7e90ad848125d54ac296eaae9903613",
+"d8/d52/classe57_1_1_node.html#afa20a37c5ecf97fcffc1101f021130f2",
+"dc/d1c/namespacee57.html#a618d22a07440f27db5050260682c5b18a61a5f8f186ae06ba09d1ce8e8100c08d",
+"dc/d25/structe57_1_1_point_standardized_fields_available.html#ad6cf350f747ffd47003f78d865df1958",
+"de/d97/structe57_1_1_line_group_record.html#a8c19b8f9fcd6b8e37c179fcd7715d5a5"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';

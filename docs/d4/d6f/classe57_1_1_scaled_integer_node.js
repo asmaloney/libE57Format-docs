@@ -5,6 +5,7 @@ var classe57_1_1_scaled_integer_node =
     [ "ScaledIntegerNode", "d4/d6f/classe57_1_1_scaled_integer_node.html#aaa741d37c61e0de38ed45ea078aff488", null ],
     [ "ScaledIntegerNode", "d4/d6f/classe57_1_1_scaled_integer_node.html#aa17a35b839e3efec0f71a89214047583", null ],
     [ "ScaledIntegerNode", "d4/d6f/classe57_1_1_scaled_integer_node.html#aea4c161b6c195b5c18327e5cf1781eb6", null ],
+    [ "ScaledIntegerNode", "d4/d6f/classe57_1_1_scaled_integer_node.html#a8f91d7b7e0062487bf2caed4d7389187", null ],
     [ "ScaledIntegerNode", "d4/d6f/classe57_1_1_scaled_integer_node.html#aa8b6e1f0b213fc160d18ce29da1d8a99", null ],
     [ "checkInvariant", "d4/d6f/classe57_1_1_scaled_integer_node.html#abe9b2547f1b4e6cc98aba046608eca76", null ],
     [ "destImageFile", "d4/d6f/classe57_1_1_scaled_integer_node.html#a0ad14298d4ac76ccdc1a6134af1c7bf4", null ],

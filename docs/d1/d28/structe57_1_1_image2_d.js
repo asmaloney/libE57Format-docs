@@ -1,5 +1,9 @@
 var structe57_1_1_image2_d =
 [
+    [ "isCylindrical", "d1/d28/structe57_1_1_image2_d.html#af778078d5567d6aafd2f65fbc7370858", null ],
+    [ "isPinhole", "d1/d28/structe57_1_1_image2_d.html#abba74c56336d2fa04ed99be53af4a139", null ],
+    [ "isSpherical", "d1/d28/structe57_1_1_image2_d.html#a7de4f485e3c540c8a41a081f3de3a654", null ],
+    [ "isVisual", "d1/d28/structe57_1_1_image2_d.html#a43d063d73957ffc731dea92ad289ac78", null ],
     [ "acquisitionDateTime", "d1/d28/structe57_1_1_image2_d.html#af1f3ed359315c32e4c3b0651a448acf9", null ],
     [ "associatedData3DGuid", "d1/d28/structe57_1_1_image2_d.html#aaf53c2ed32848a4b1fd1eeaf847c7398", null ],
     [ "cylindricalRepresentation", "d1/d28/structe57_1_1_image2_d.html#aee1779a928974f3420f63303235f6997", null ],

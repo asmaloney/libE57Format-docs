@@ -28,7 +28,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libE57Format<span id="projectnumber">&#160;3.4.0</span>
+   <div id="projectname">libE57Format<span id="projectnumber">&#160;3.5.0</span>
    </div>
    <div id="projectbrief">C++ library for reading &amp; writing the E57 file format for point cloud data</div>
   </td>
@@ -127,6 +127,13 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('d1/d28/structe
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="../../dc/d5b/structe57_1_1_image2_d__coll__graph.svg" width="100%" height="553"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 <center><span class="legend">[<a target="top" href="../../graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public Member Functions</h2></td></tr>
+<tr class="memitem:af778078d5567d6aafd2f65fbc7370858" id="r_af778078d5567d6aafd2f65fbc7370858"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#af778078d5567d6aafd2f65fbc7370858">isCylindrical</a> () const</td></tr>
+<tr class="memitem:abba74c56336d2fa04ed99be53af4a139" id="r_abba74c56336d2fa04ed99be53af4a139"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#abba74c56336d2fa04ed99be53af4a139">isPinhole</a> () const</td></tr>
+<tr class="memitem:a7de4f485e3c540c8a41a081f3de3a654" id="r_a7de4f485e3c540c8a41a081f3de3a654"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a7de4f485e3c540c8a41a081f3de3a654">isSpherical</a> () const</td></tr>
+<tr class="memitem:a43d063d73957ffc731dea92ad289ac78" id="r_a43d063d73957ffc731dea92ad289ac78"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a43d063d73957ffc731dea92ad289ac78">isVisual</a> () const</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:af1f3ed359315c32e4c3b0651a448acf9" id="r_af1f3ed359315c32e4c3b0651a448acf9"><td class="memItemLeft"><a class="el" href="../../d1/dd7/structe57_1_1_date_time.html">DateTime</a>&#160;</td><td class="memItemRight"><a class="el" href="#af1f3ed359315c32e4c3b0651a448acf9">acquisitionDateTime</a></td></tr>
@@ -157,7 +164,80 @@ Public Attributes</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Stores an image from a camera. </p>
-</div><a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="af778078d5567d6aafd2f65fbc7370858" name="af778078d5567d6aafd2f65fbc7370858"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af778078d5567d6aafd2f65fbc7370858">&#9670;&#160;</a></span>isCylindrical()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool e57::Image2D::isCylindrical </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Is this <a class="el" href="../../d1/d28/structe57_1_1_image2_d.html" title="Stores an image from a camera.">Image2D</a> using the cylindrical representation? A representation is considered used if any of the *Representation fields are modified. </p>
+
+</div>
+</div>
+<a id="abba74c56336d2fa04ed99be53af4a139" name="abba74c56336d2fa04ed99be53af4a139"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abba74c56336d2fa04ed99be53af4a139">&#9670;&#160;</a></span>isPinhole()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool e57::Image2D::isPinhole </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Is this <a class="el" href="../../d1/d28/structe57_1_1_image2_d.html" title="Stores an image from a camera.">Image2D</a> using the pinhole representation? A representation is considered used if any of the *Representation fields are modified. </p>
+
+</div>
+</div>
+<a id="a7de4f485e3c540c8a41a081f3de3a654" name="a7de4f485e3c540c8a41a081f3de3a654"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7de4f485e3c540c8a41a081f3de3a654">&#9670;&#160;</a></span>isSpherical()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool e57::Image2D::isSpherical </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Is this <a class="el" href="../../d1/d28/structe57_1_1_image2_d.html" title="Stores an image from a camera.">Image2D</a> using the spherical representation? A representation is considered used if any of the *Representation fields are modified. </p>
+
+</div>
+</div>
+<a id="a43d063d73957ffc731dea92ad289ac78" name="a43d063d73957ffc731dea92ad289ac78"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a43d063d73957ffc731dea92ad289ac78">&#9670;&#160;</a></span>isVisual()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool e57::Image2D::isVisual </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Is this <a class="el" href="../../d1/d28/structe57_1_1_image2_d.html" title="Stores an image from a camera.">Image2D</a> using the visual representation? A representation is considered used if any of the *Representation fields are modified. </p>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
 <a id="af1f3ed359315c32e4c3b0651a448acf9" name="af1f3ed359315c32e4c3b0651a448acf9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af1f3ed359315c32e4c3b0651a448acf9">&#9670;&#160;</a></span>acquisitionDateTime</h2>
 
@@ -379,8 +459,9 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
-<hr/>The documentation for this struct was generated from the following file:<ul>
+<hr/>The documentation for this struct was generated from the following files:<ul>
 <li><a class="el" href="../../d3/d5e/_e57_simple_data_8h_source.html">E57SimpleData.h</a></li>
+<li><a class="el" href="../../de/db4/_e57_simple_data_8cpp.html">E57SimpleData.cpp</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->

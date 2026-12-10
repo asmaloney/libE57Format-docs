@@ -28,7 +28,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libE57Format<span id="projectnumber">&#160;3.4.0</span>
+   <div id="projectname">libE57Format<span id="projectnumber">&#160;3.5.0</span>
    </div>
    <div id="projectbrief">C++ library for reading &amp; writing the E57 file format for point cloud data</div>
   </td>
@@ -125,7 +125,9 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('dd/d6c/classe5
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a61521a543c53e53ae5fd8f1ac0e1c679" id="r_a61521a543c53e53ae5fd8f1ac0e1c679"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a61521a543c53e53ae5fd8f1ac0e1c679">FloatNode</a> ()=delete</td></tr>
 <tr class="memitem:a8f7c303cf23a11394be4ace3e94a0a68" id="r_a8f7c303cf23a11394be4ace3e94a0a68"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a8f7c303cf23a11394be4ace3e94a0a68">FloatNode</a> (const <a class="el" href="../../d6/d6f/classe57_1_1_image_file.html">ImageFile</a> &amp;destImageFile, double value=0.0, <a class="el" href="../../dc/d1c/namespacee57.html#a618d22a07440f27db5050260682c5b18">FloatPrecision</a> precision=<a class="el" href="../../dc/d1c/namespacee57.html#a618d22a07440f27db5050260682c5b18a61a5f8f186ae06ba09d1ce8e8100c08d">PrecisionDouble</a>, double minimum=DOUBLE_MIN, double maximum=DOUBLE_MAX)</td></tr>
-<tr class="memdesc:a8f7c303cf23a11394be4ace3e94a0a68"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create an E57 element for storing an double precision IEEE floating point number.  <br /></td></tr>
+<tr class="memdesc:a8f7c303cf23a11394be4ace3e94a0a68"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create an E57 element for storing a double precision IEEE floating point number.  <br /></td></tr>
+<tr class="memitem:a67ce8971a8c1a1ef6713ddcc1691679c" id="r_a67ce8971a8c1a1ef6713ddcc1691679c"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a67ce8971a8c1a1ef6713ddcc1691679c">FloatNode</a> (const <a class="el" href="../../d6/d6f/classe57_1_1_image_file.html">ImageFile</a> &amp;destImageFile, <a class="el" href="../../dc/d1c/namespacee57.html#a618d22a07440f27db5050260682c5b18">FloatPrecision</a> precision, double minimum, double maximum)</td></tr>
+<tr class="memdesc:a67ce8971a8c1a1ef6713ddcc1691679c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create an E57 element for storing a double precision IEEE floating point number element in a <a class="el" href="../../dc/d3e/classe57_1_1_compressed_vector_node.html" title="An E57 element containing ordered vector of child nodes, stored in an efficient binary format.">CompressedVectorNode</a> prototype.  <br /></td></tr>
 <tr class="memitem:a1b78119f02f548334dcaae09ee6b7bd0" id="r_a1b78119f02f548334dcaae09ee6b7bd0"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a1b78119f02f548334dcaae09ee6b7bd0">FloatNode</a> (const <a class="el" href="../../d8/d52/classe57_1_1_node.html">Node</a> &amp;n)</td></tr>
 <tr class="memdesc:a1b78119f02f548334dcaae09ee6b7bd0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Downcast a generic <a class="el" href="../../d8/d52/classe57_1_1_node.html" title="Generic handle to any of the 8 types of E57 element objects.">Node</a> handle to a <a class="el" href="../../dd/d6c/classe57_1_1_float_node.html" title="An E57 element encoding a single or double precision IEEE floating point number.">FloatNode</a> handle.  <br /></td></tr>
 <tr class="memitem:acdf4617e07488bbd970a1c27a820da31" id="r_acdf4617e07488bbd970a1c27a820da31"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#acdf4617e07488bbd970a1c27a820da31">checkInvariant</a> (bool doRecurse=true, bool doUpcast=true) const</td></tr>
@@ -157,7 +159,7 @@ Public Member Functions</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>An E57 element encoding a single or double precision IEEE floating point number. </p>
-<p>An <a class="el" href="../../dd/d6c/classe57_1_1_float_node.html" title="An E57 element encoding a single or double precision IEEE floating point number.">FloatNode</a> is a terminal node (i.e. having no children) that holds an IEEE floating point value, and minimum/maximum bounds. The precision of the floating point value and attributes may be either single or double precision. Once the <a class="el" href="../../dd/d6c/classe57_1_1_float_node.html" title="An E57 element encoding a single or double precision IEEE floating point number.">FloatNode</a> value and attributes are set at creation, they may not be modified.</p>
+<p>A <a class="el" href="../../dd/d6c/classe57_1_1_float_node.html" title="An E57 element encoding a single or double precision IEEE floating point number.">FloatNode</a> is a terminal node (i.e. having no children) that holds an IEEE floating point value, and minimum/maximum bounds. The precision of the floating point value and attributes may be either single or double precision. Once the <a class="el" href="../../dd/d6c/classe57_1_1_float_node.html" title="An E57 element encoding a single or double precision IEEE floating point number.">FloatNode</a> value and attributes are set at creation, they may not be modified.</p>
 <p>If the precision option of the <a class="el" href="../../dd/d6c/classe57_1_1_float_node.html" title="An E57 element encoding a single or double precision IEEE floating point number.">FloatNode</a> is Single: The minimum attribute may be a number in the interval [-3.402823466e+38, 3.402823466e+38]. The maximum attribute may be a number in the interval [maximum, 3.402823466e+38]. The value may be a number in the interval [minimum, maximum].</p>
 <p>If the precision option of the <a class="el" href="../../dd/d6c/classe57_1_1_float_node.html" title="An E57 element encoding a single or double precision IEEE floating point number.">FloatNode</a> is Double: The minimum attribute may be a number in the interval [-1.7976931348623158e+308, 1.7976931348623158e+308]. The maximum attribute may be a number in the interval [maximum, 1.7976931348623158e+308]. The value may be a number in the interval [minimum, maximum].</p>
 <p>See <a class="el" href="../../d8/d52/classe57_1_1_node.html" title="Generic handle to any of the 8 types of E57 element objects.">Node</a> class discussion for discussion of the common functions that <a class="el" href="../../d5/de9/classe57_1_1_structure_node.html" title="An E57 element containing named child nodes.">StructureNode</a> supports.</p>
@@ -197,7 +199,7 @@ Class Invariant</h1>
 </div><!-- fragment --> <dl class="section see"><dt>See also</dt><dd><a class="el" href="../../d8/d52/classe57_1_1_node.html" title="Generic handle to any of the 8 types of E57 element objects.">Node</a> </dd></dl>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a61521a543c53e53ae5fd8f1ac0e1c679" name="a61521a543c53e53ae5fd8f1ac0e1c679"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a61521a543c53e53ae5fd8f1ac0e1c679">&#9670;&#160;</a></span>FloatNode() <span class="overload">[1/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a61521a543c53e53ae5fd8f1ac0e1c679">&#9670;&#160;</a></span>FloatNode() <span class="overload">[1/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -222,7 +224,7 @@ Class Invariant</h1>
 </div>
 </div>
 <a id="a8f7c303cf23a11394be4ace3e94a0a68" name="a8f7c303cf23a11394be4ace3e94a0a68"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8f7c303cf23a11394be4ace3e94a0a68">&#9670;&#160;</a></span>FloatNode() <span class="overload">[2/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a8f7c303cf23a11394be4ace3e94a0a68">&#9670;&#160;</a></span>FloatNode() <span class="overload">[2/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -263,7 +265,7 @@ Class Invariant</h1>
 </table>
 </div><div class="memdoc">
 
-<p>Create an E57 element for storing an double precision IEEE floating point number. </p>
+<p>Create an E57 element for storing a double precision IEEE floating point number. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">destImageFile</td><td>The <a class="el" href="../../d6/d6f/classe57_1_1_image_file.html" title="An ASTM E57 3D format file object.">ImageFile</a> where the new node will eventually be stored. </td></tr>
@@ -274,10 +276,10 @@ Class Invariant</h1>
   </table>
   </dd>
 </dl>
-<p>An <a class="el" href="../../dd/d6c/classe57_1_1_float_node.html" title="An E57 element encoding a single or double precision IEEE floating point number.">FloatNode</a> stores an IEEE floating point number and a lower and upper bound. The <a class="el" href="../../dd/d6c/classe57_1_1_float_node.html" title="An E57 element encoding a single or double precision IEEE floating point number.">FloatNode</a> class corresponds to the ASTM E57 standard Float element. See the class discussion at bottom of <a class="el" href="../../dd/d6c/classe57_1_1_float_node.html" title="An E57 element encoding a single or double precision IEEE floating point number.">FloatNode</a> page for more details.</p>
+<p>A <a class="el" href="../../dd/d6c/classe57_1_1_float_node.html" title="An E57 element encoding a single or double precision IEEE floating point number.">FloatNode</a> stores an IEEE floating point number and a lower and upper bound. The <a class="el" href="../../dd/d6c/classe57_1_1_float_node.html" title="An E57 element encoding a single or double precision IEEE floating point number.">FloatNode</a> class corresponds to the ASTM E57 standard Float element. See the class discussion at bottom of <a class="el" href="../../dd/d6c/classe57_1_1_float_node.html" title="An E57 element encoding a single or double precision IEEE floating point number.">FloatNode</a> page for more details.</p>
 <p>The <em class="arg">destImageFile</em> indicates which <a class="el" href="../../d6/d6f/classe57_1_1_image_file.html" title="An ASTM E57 3D format file object.">ImageFile</a> the <a class="el" href="../../dd/d6c/classe57_1_1_float_node.html" title="An E57 element encoding a single or double precision IEEE floating point number.">FloatNode</a> will eventually be attached to. A node is attached to an <a class="el" href="../../d6/d6f/classe57_1_1_image_file.html" title="An ASTM E57 3D format file object.">ImageFile</a> by adding it underneath the predefined root of the <a class="el" href="../../d6/d6f/classe57_1_1_image_file.html" title="An ASTM E57 3D format file object.">ImageFile</a> (gotten from <a class="el" href="../../d6/d6f/classe57_1_1_image_file.html#a02d6566b4dc1189e9efeb6ca04355d60" title="Get the pre-established root StructureNode of the E57 ImageFile.">ImageFile::root</a>). It is not an error to fail to attach the <a class="el" href="../../dd/d6c/classe57_1_1_float_node.html" title="An E57 element encoding a single or double precision IEEE floating point number.">FloatNode</a> to the <em class="arg">destImageFile</em>. It is an error to attempt to attach the <a class="el" href="../../dd/d6c/classe57_1_1_float_node.html" title="An E57 element encoding a single or double precision IEEE floating point number.">FloatNode</a> to a different <a class="el" href="../../d6/d6f/classe57_1_1_image_file.html" title="An ASTM E57 3D format file object.">ImageFile</a>.</p>
-<p>There is only one <a class="el" href="../../dd/d6c/classe57_1_1_float_node.html" title="An E57 element encoding a single or double precision IEEE floating point number.">FloatNode</a> constructor that handles both <a class="el" href="../../dc/d1c/namespacee57.html#a618d22a07440f27db5050260682c5b18aee71f2c8a9f905d2657a69681404074d" title="32 bit IEEE floating point number format">PrecisionSingle</a> and <a class="el" href="../../dc/d1c/namespacee57.html#a618d22a07440f27db5050260682c5b18a61a5f8f186ae06ba09d1ce8e8100c08d" title="64 bit IEEE floating point number format">PrecisionDouble</a> precision cases. If <em class="arg">precision</em> = <a class="el" href="../../dc/d1c/namespacee57.html#a618d22a07440f27db5050260682c5b18aee71f2c8a9f905d2657a69681404074d" title="32 bit IEEE floating point number format">PrecisionSingle</a>, then the object will silently round the double precision <em class="arg">value</em> to the nearest representable single precision value. In this case, the lower bits will be lost, and if the value is outside the representable range of a single precision number, the exponent may be changed. The same is true for the <em class="arg">minimum</em> and <em class="arg">maximum</em> arguments.</p>
-<dl class="section warning"><dt>Warning</dt><dd>It is an error to give an <em class="arg">value</em> outside the <em class="arg">minimum</em> / <em class="arg">maximum</em> bounds, even if the <a class="el" href="../../dd/d6c/classe57_1_1_float_node.html" title="An E57 element encoding a single or double precision IEEE floating point number.">FloatNode</a> is destined to be used in a <a class="el" href="../../dc/d3e/classe57_1_1_compressed_vector_node.html" title="An E57 element containing ordered vector of child nodes, stored in an efficient binary format.">CompressedVectorNode</a> prototype (where the <em class="arg">value</em> will be ignored). If the <a class="el" href="../../dd/d6c/classe57_1_1_float_node.html" title="An E57 element encoding a single or double precision IEEE floating point number.">FloatNode</a> is to be used in a prototype, it is recommended to specify a <em class="arg">value</em> = 0 if 0 is within bounds, or a <em class="arg">value</em> = <em class="arg">minimum</em> if 0 is not within bounds.</dd></dl>
+<p>There is one <a class="el" href="../../dd/d6c/classe57_1_1_float_node.html" title="An E57 element encoding a single or double precision IEEE floating point number.">FloatNode</a> constructor that handles both <a class="el" href="../../dc/d1c/namespacee57.html#a618d22a07440f27db5050260682c5b18aee71f2c8a9f905d2657a69681404074d" title="32 bit IEEE floating point number format">PrecisionSingle</a> and <a class="el" href="../../dc/d1c/namespacee57.html#a618d22a07440f27db5050260682c5b18a61a5f8f186ae06ba09d1ce8e8100c08d" title="64 bit IEEE floating point number format">PrecisionDouble</a> precision cases. If <em class="arg">precision</em> = <a class="el" href="../../dc/d1c/namespacee57.html#a618d22a07440f27db5050260682c5b18aee71f2c8a9f905d2657a69681404074d" title="32 bit IEEE floating point number format">PrecisionSingle</a>, then the object will silently round the double precision <em class="arg">value</em> to the nearest representable single precision value. In this case, the lower bits will be lost, and if the value is outside the representable range of a single precision number, the exponent may be changed. The same is true for the <em class="arg">minimum</em> and <em class="arg">maximum</em> arguments.</p>
+<dl class="section warning"><dt>Warning</dt><dd>It is an error to give an <em class="arg">value</em> outside the <em class="arg">minimum</em> / <em class="arg">maximum</em> bounds, even if the <a class="el" href="../../dd/d6c/classe57_1_1_float_node.html" title="An E57 element encoding a single or double precision IEEE floating point number.">FloatNode</a> is destined to be used in a <a class="el" href="../../dc/d3e/classe57_1_1_compressed_vector_node.html" title="An E57 element containing ordered vector of child nodes, stored in an efficient binary format.">CompressedVectorNode</a> prototype (where the <em class="arg">value</em> will be ignored). If the <a class="el" href="../../dd/d6c/classe57_1_1_float_node.html" title="An E57 element encoding a single or double precision IEEE floating point number.">FloatNode</a> is to be used in a prototype, it is recommended to to use the constructor which does not take a value parameter.</dd></dl>
 <dl class="section pre"><dt>Precondition</dt><dd>The <em class="arg">destImageFile</em> must be open (i.e. destImageFile.isOpen() must be true). </dd>
 <dd>
 The <em class="arg">destImageFile</em> must have been opened in write mode (i.e. destImageFile.isWritable() must be true). </dd>
@@ -297,8 +299,75 @@ minimum &lt;= value &lt;= maximum</dd></dl>
 
 </div>
 </div>
+<a id="a67ce8971a8c1a1ef6713ddcc1691679c" name="a67ce8971a8c1a1ef6713ddcc1691679c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a67ce8971a8c1a1ef6713ddcc1691679c">&#9670;&#160;</a></span>FloatNode() <span class="overload">[3/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FloatNode::FloatNode </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d6/d6f/classe57_1_1_image_file.html">ImageFile</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>destImageFile</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../dc/d1c/namespacee57.html#a618d22a07440f27db5050260682c5b18">FloatPrecision</a></td>          <td class="paramname"><span class="paramname"><em>precision</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>minimum</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>maximum</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel explicit">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Create an E57 element for storing a double precision IEEE floating point number element in a <a class="el" href="../../dc/d3e/classe57_1_1_compressed_vector_node.html" title="An E57 element containing ordered vector of child nodes, stored in an efficient binary format.">CompressedVectorNode</a> prototype. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">destImageFile</td><td>The <a class="el" href="../../d6/d6f/classe57_1_1_image_file.html" title="An ASTM E57 3D format file object.">ImageFile</a> where the new node will eventually be stored. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">precision</td><td>The precision of IEEE floating point to use. May be <a class="el" href="../../dc/d1c/namespacee57.html#a618d22a07440f27db5050260682c5b18aee71f2c8a9f905d2657a69681404074d" title="32 bit IEEE floating point number format">PrecisionSingle</a> or <a class="el" href="../../dc/d1c/namespacee57.html#a618d22a07440f27db5050260682c5b18a61a5f8f186ae06ba09d1ce8e8100c08d" title="64 bit IEEE floating point number format">PrecisionDouble</a>. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">minimum</td><td>The smallest value that the element may take. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">maximum</td><td>The largest value that the element may take.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>A <a class="el" href="../../dd/d6c/classe57_1_1_float_node.html" title="An E57 element encoding a single or double precision IEEE floating point number.">FloatNode</a> stores an IEEE floating point number and a lower and upper bound. In the prototype node, the value is left as the default value of 0.0. The <a class="el" href="../../dd/d6c/classe57_1_1_float_node.html" title="An E57 element encoding a single or double precision IEEE floating point number.">FloatNode</a> class corresponds to the ASTM E57 standard Float element. See the class discussion at bottom of <a class="el" href="../../dd/d6c/classe57_1_1_float_node.html" title="An E57 element encoding a single or double precision IEEE floating point number.">FloatNode</a> page for more details.</p>
+<p>The <em class="arg">destImageFile</em> indicates which <a class="el" href="../../d6/d6f/classe57_1_1_image_file.html" title="An ASTM E57 3D format file object.">ImageFile</a> the <a class="el" href="../../dd/d6c/classe57_1_1_float_node.html" title="An E57 element encoding a single or double precision IEEE floating point number.">FloatNode</a> will eventually be attached to. A node is attached to an <a class="el" href="../../d6/d6f/classe57_1_1_image_file.html" title="An ASTM E57 3D format file object.">ImageFile</a> by adding it underneath the predefined root of the <a class="el" href="../../d6/d6f/classe57_1_1_image_file.html" title="An ASTM E57 3D format file object.">ImageFile</a> (gotten from <a class="el" href="../../d6/d6f/classe57_1_1_image_file.html#a02d6566b4dc1189e9efeb6ca04355d60" title="Get the pre-established root StructureNode of the E57 ImageFile.">ImageFile::root</a>). It is not an error to fail to attach the <a class="el" href="../../dd/d6c/classe57_1_1_float_node.html" title="An E57 element encoding a single or double precision IEEE floating point number.">FloatNode</a> to the <em class="arg">destImageFile</em>. It is an error to attempt to attach the <a class="el" href="../../dd/d6c/classe57_1_1_float_node.html" title="An E57 element encoding a single or double precision IEEE floating point number.">FloatNode</a> to a different <a class="el" href="../../d6/d6f/classe57_1_1_image_file.html" title="An ASTM E57 3D format file object.">ImageFile</a>.</p>
+<p>The <a class="el" href="../../dd/d6c/classe57_1_1_float_node.html" title="An E57 element encoding a single or double precision IEEE floating point number.">FloatNode</a> constructor handles both <a class="el" href="../../dc/d1c/namespacee57.html#a618d22a07440f27db5050260682c5b18aee71f2c8a9f905d2657a69681404074d" title="32 bit IEEE floating point number format">PrecisionSingle</a> and <a class="el" href="../../dc/d1c/namespacee57.html#a618d22a07440f27db5050260682c5b18a61a5f8f186ae06ba09d1ce8e8100c08d" title="64 bit IEEE floating point number format">PrecisionDouble</a> precision cases. If <em class="arg">precision</em> = <a class="el" href="../../dc/d1c/namespacee57.html#a618d22a07440f27db5050260682c5b18aee71f2c8a9f905d2657a69681404074d" title="32 bit IEEE floating point number format">PrecisionSingle</a>, then the object will silently round the double precision <em class="arg">minimum</em> and <em class="arg">maximum</em> arguments to the nearest representable single precision value. In this case, the lower bits will be lost.</p>
+<p>This version of the constructor is intended to be used when creating a <a class="el" href="../../dc/d3e/classe57_1_1_compressed_vector_node.html" title="An E57 element containing ordered vector of child nodes, stored in an efficient binary format.">CompressedVectorNode</a> prototype node. It differs from the other constructors in that it does not take a value parameter, so it does not check bounds. This avoids an <a class="el" href="../../dc/d1c/namespacee57.html#a77d3e5c151623b81b466776db16d94e4a49ae2a3898e3ed39f9249413996da835" title="element value out of min/max bounds">ErrorValueOutOfBounds</a> exception when the minimum value passed in is greater than 0.</p>
+<dl class="section pre"><dt>Precondition</dt><dd>The <em class="arg">destImageFile</em> must be open (i.e. destImageFile.isOpen() must be true). </dd>
+<dd>
+The <em class="arg">destImageFile</em> must have been opened in write mode (i.e. destImageFile.isWritable() must be true).</dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="../../dc/d1c/namespacee57.html#a77d3e5c151623b81b466776db16d94e4a516dfe2d6c099fc5b5fbc61b87a5f4ca" title="bad API function argument provided by user">ErrorBadAPIArgument</a></td><td>(n/c) </td></tr>
+    <tr><td class="paramname"><a class="el" href="../../dc/d1c/namespacee57.html#a77d3e5c151623b81b466776db16d94e4a8665f887fde1aa59ae0043db50c14299" title="destImageFile is no longer open">ErrorImageFileNotOpen</a></td><td>(n/c) </td></tr>
+    <tr><td class="paramname"><a class="el" href="../../dc/d1c/namespacee57.html#a77d3e5c151623b81b466776db16d94e4a060bb971a16c49b2d49be47af6206147" title="can&#39;t modify read only file">ErrorFileReadOnly</a></td><td>(n/c) </td></tr>
+    <tr><td class="paramname"><a class="el" href="../../dc/d1c/namespacee57.html#a77d3e5c151623b81b466776db16d94e4aab30d5fa82446b3c27ed34d33919b5e1" title="An unrecoverable inconsistent internal state was detected.">ErrorInternal</a></td><td>All objects in undocumented state</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="../../dc/d1c/namespacee57.html#a618d22a07440f27db5050260682c5b18" title="The IEEE floating point number precisions supported.">FloatPrecision</a>, <a class="el" href="../../d8/d52/classe57_1_1_node.html" title="Generic handle to any of the 8 types of E57 element objects.">Node</a>, <a class="el" href="../../dc/d3e/classe57_1_1_compressed_vector_node.html" title="An E57 element containing ordered vector of child nodes, stored in an efficient binary format.">CompressedVectorNode</a>, <a class="el" href="../../dc/d3e/classe57_1_1_compressed_vector_node.html#a405ea96c9d08491a571b73ba14a16972" title="Get the prototype tree that describes the types in the record.">CompressedVectorNode::prototype</a> </dd></dl>
+
+</div>
+</div>
 <a id="a1b78119f02f548334dcaae09ee6b7bd0" name="a1b78119f02f548334dcaae09ee6b7bd0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1b78119f02f548334dcaae09ee6b7bd0">&#9670;&#160;</a></span>FloatNode() <span class="overload">[3/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a1b78119f02f548334dcaae09ee6b7bd0">&#9670;&#160;</a></span>FloatNode() <span class="overload">[4/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">

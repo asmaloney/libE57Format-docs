@@ -28,7 +28,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libE57Format<span id="projectnumber">&#160;3.4.0</span>
+   <div id="projectname">libE57Format<span id="projectnumber">&#160;3.5.0</span>
    </div>
    <div id="projectbrief">C++ library for reading &amp; writing the E57 file format for point cloud data</div>
   </td>
@@ -133,7 +133,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a9a3651644ee1ad37392de60484933097"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if the file is open.  <br /></td></tr>
 <tr id="pub-methods-0" class="groupHeader"><td colspan="2"><div class="groupHeader">Image2D</div></td></tr>
 <tr class="memitem:a2df80a5f77816647b4ce87c651aeb75b" id="r_a2df80a5f77816647b4ce87c651aeb75b"><td class="memItemLeft">int64_t&#160;</td><td class="memItemRight"><a class="el" href="#a2df80a5f77816647b4ce87c651aeb75b">WriteImage2DData</a> (<a class="el" href="../../d1/d28/structe57_1_1_image2_d.html">Image2D</a> &amp;image2DHeader, <a class="el" href="../../dc/d1c/namespacee57.html#a9e6406ed43079c9c575971f1c52c0821">Image2DType</a> imageType, <a class="el" href="../../dc/d1c/namespacee57.html#a8748694e2ef57a688e0ac0535c9daaf5">Image2DProjection</a> imageProjection, int64_t startPos, void *buffer, int64_t byteCount)</td></tr>
-<tr class="memdesc:a2df80a5f77816647b4ce87c651aeb75b"><td class="mdescLeft">&#160;</td><td class="mdescRight">This function writes the <a class="el" href="../../d1/d28/structe57_1_1_image2_d.html" title="Stores an image from a camera.">Image2D</a> data to the file.  <br /></td></tr>
+<tr class="memdesc:a2df80a5f77816647b4ce87c651aeb75b"><td class="mdescLeft">&#160;</td><td class="mdescRight">This function creates and writes an <a class="el" href="../../d1/d28/structe57_1_1_image2_d.html" title="Stores an image from a camera.">Image2D</a> to the file.  <br /></td></tr>
 <tr class="memitem:a95cb47c0be109badbdc29f21b97a6229" id="r_a95cb47c0be109badbdc29f21b97a6229"><td class="memItemLeft">int64_t&#160;</td><td class="memItemRight"><a class="el" href="#a95cb47c0be109badbdc29f21b97a6229">NewImage2D</a> (<a class="el" href="../../d1/d28/structe57_1_1_image2_d.html">Image2D</a> &amp;image2DHeader)</td></tr>
 <tr class="memdesc:a95cb47c0be109badbdc29f21b97a6229"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes a new <a class="el" href="../../d1/d28/structe57_1_1_image2_d.html" title="Stores an image from a camera.">Image2D</a> header.  <br /></td></tr>
 <tr class="memitem:a9de44c17db00cd35183c1b37a3cb14b2" id="r_a9de44c17db00cd35183c1b37a3cb14b2"><td class="memItemLeft">int64_t&#160;</td><td class="memItemRight"><a class="el" href="#a9de44c17db00cd35183c1b37a3cb14b2">WriteImage2DData</a> (int64_t imageIndex, <a class="el" href="../../dc/d1c/namespacee57.html#a9e6406ed43079c9c575971f1c52c0821">Image2DType</a> imageType, <a class="el" href="../../dc/d1c/namespacee57.html#a8748694e2ef57a688e0ac0535c9daaf5">Image2DProjection</a> imageProjection, void *buffer, int64_t start, int64_t count)</td></tr>
@@ -230,7 +230,7 @@ Public Member Functions</h2></td></tr>
   </table>
   </dd>
 </dl>
-<dl class="deprecated"><dt><b><a class="el" href="../../da/d58/deprecated.html#_deprecated000002">Deprecated</a></b></dt><dd>Will be removed in 4.0. Use <a class="el" href="#aea8f48a1c5f5bb549739a097572ecf90" title="Writer constructor.">Writer( const ustring &amp;filePath, const
+<dl class="deprecated"><dt><b><a class="el" href="../../da/d58/deprecated.html#_deprecated000001">Deprecated</a></b></dt><dd>Will be removed in 4.0. Use <a class="el" href="#aea8f48a1c5f5bb549739a097572ecf90" title="Writer constructor.">Writer( const ustring &amp;filePath, const
 WriterOptions &amp;options )</a> instead. </dd></dl>
 <dl class="deprecated"><dt><b><a class="el" href="../../da/d58/deprecated.html#_deprecated000004">Deprecated</a></b></dt><dd>Will be removed in 4.0. Use Writer( ustring, WriterOptions ).</dd></dl>
 
@@ -611,8 +611,8 @@ WriterOptions &amp;options )</a> instead. </dd></dl>
       </table>
 </div><div class="memdoc">
 
-<p>This function writes the <a class="el" href="../../d1/d28/structe57_1_1_image2_d.html" title="Stores an image from a camera.">Image2D</a> data to the file. </p>
-<dl class="section note"><dt>Note</dt><dd><code class="param">image2DHeader</code> may be modified (adding a guid or adding missing, required fields). </dd></dl>
+<p>This function creates and writes an <a class="el" href="../../d1/d28/structe57_1_1_image2_d.html" title="Stores an image from a camera.">Image2D</a> to the file. </p>
+<p>The user needs to configure a <a class="el" href="../../d1/d28/structe57_1_1_image2_d.html" title="Stores an image from a camera.">Image2D</a> structure with all the image information before making this call. If you need to write multiple image types (a visual reference image AND one of the other projections or an image mask) to the same <a class="el" href="../../d1/d28/structe57_1_1_image2_d.html" title="Stores an image from a camera.">Image2D</a>, you should call <a class="el" href="#a95cb47c0be109badbdc29f21b97a6229" title="NewImage2D">NewImage2D</a> and then, using the returned index, call the other <a class="el" href="#a2df80a5f77816647b4ce87c651aeb75b" title="WriteImage2DData">WriteImage2DData</a> method once for each projection/image type combination. </p><dl class="section note"><dt>Note</dt><dd><code class="param">image2DHeader</code> may be modified (adding a guid or adding missing, required fields). </dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in,out]</td><td class="paramname">image2DHeader</td><td>header metadata </td></tr>

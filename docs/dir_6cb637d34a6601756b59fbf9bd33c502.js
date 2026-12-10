@@ -8,7 +8,7 @@ var dir_6cb637d34a6601756b59fbf9bd33c502 =
     [ "E57Exception.cpp", "dd/d82/_e57_exception_8cpp.html", null ],
     [ "E57SimpleData.cpp", "de/db4/_e57_simple_data_8cpp.html", "de/db4/_e57_simple_data_8cpp" ],
     [ "E57SimpleReader.cpp", "dd/d80/_e57_simple_reader_8cpp.html", null ],
-    [ "E57SimpleWriter.cpp", "dc/d80/_e57_simple_writer_8cpp.html", null ],
+    [ "E57SimpleWriter.cpp", "dc/d80/_e57_simple_writer_8cpp.html", "dc/d80/_e57_simple_writer_8cpp" ],
     [ "E57Version.cpp", "de/d47/_e57_version_8cpp.html", "de/d47/_e57_version_8cpp" ],
     [ "FloatNode.cpp", "d0/dfe/_float_node_8cpp.html", null ],
     [ "ImageFile.cpp", "de/d91/_image_file_8cpp.html", null ],

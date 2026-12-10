@@ -28,7 +28,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">libE57Format<span id="projectnumber">&#160;3.4.0</span>
+   <div id="projectname">libE57Format<span id="projectnumber">&#160;3.5.0</span>
    </div>
    <div id="projectbrief">C++ library for reading &amp; writing the E57 file format for point cloud data</div>
   </td>
@@ -124,6 +124,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('d6/da6/classe5
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:acf550c4791f2ecbeb59bff19041f7adb" id="r_acf550c4791f2ecbeb59bff19041f7adb"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#acf550c4791f2ecbeb59bff19041f7adb">IntegerNode</a> ()=delete</td></tr>
+<tr class="memitem:a8f6e2f0ee16d620e0aa385d6acbcf4b9" id="r_a8f6e2f0ee16d620e0aa385d6acbcf4b9"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a8f6e2f0ee16d620e0aa385d6acbcf4b9">IntegerNode</a> (bool ignoredSignatureBreaker, const <a class="el" href="../../d6/d6f/classe57_1_1_image_file.html">ImageFile</a> &amp;destImageFile, int64_t minimum, int64_t maximum)</td></tr>
+<tr class="memdesc:a8f6e2f0ee16d620e0aa385d6acbcf4b9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create an E57 element for storing a integer element in a <a class="el" href="../../dc/d3e/classe57_1_1_compressed_vector_node.html" title="An E57 element containing ordered vector of child nodes, stored in an efficient binary format.">CompressedVectorNode</a> prototype.  <br /></td></tr>
 <tr class="memitem:afdb02ad046bc0caec92c416dff141765" id="r_afdb02ad046bc0caec92c416dff141765"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#afdb02ad046bc0caec92c416dff141765">IntegerNode</a> (const <a class="el" href="../../d6/d6f/classe57_1_1_image_file.html">ImageFile</a> &amp;destImageFile, int64_t value=0, int64_t minimum=INT64_MIN, int64_t maximum=INT64_MAX)</td></tr>
 <tr class="memdesc:afdb02ad046bc0caec92c416dff141765"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create an E57 element for storing a integer value.  <br /></td></tr>
 <tr class="memitem:a23928f7a86c03733627d6e8b86e21945" id="r_a23928f7a86c03733627d6e8b86e21945"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a23928f7a86c03733627d6e8b86e21945">IntegerNode</a> (const <a class="el" href="../../d8/d52/classe57_1_1_node.html">Node</a> &amp;n)</td></tr>
@@ -186,7 +188,7 @@ Class Invariant</h1>
 </div><!-- fragment --> <dl class="section see"><dt>See also</dt><dd><a class="el" href="../../d8/d52/classe57_1_1_node.html" title="Generic handle to any of the 8 types of E57 element objects.">Node</a>, CompressedVector </dd></dl>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="acf550c4791f2ecbeb59bff19041f7adb" name="acf550c4791f2ecbeb59bff19041f7adb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#acf550c4791f2ecbeb59bff19041f7adb">&#9670;&#160;</a></span>IntegerNode() <span class="overload">[1/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#acf550c4791f2ecbeb59bff19041f7adb">&#9670;&#160;</a></span>IntegerNode() <span class="overload">[1/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -211,7 +213,7 @@ Class Invariant</h1>
 </div>
 </div>
 <a id="afdb02ad046bc0caec92c416dff141765" name="afdb02ad046bc0caec92c416dff141765"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afdb02ad046bc0caec92c416dff141765">&#9670;&#160;</a></span>IntegerNode() <span class="overload">[2/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#afdb02ad046bc0caec92c416dff141765">&#9670;&#160;</a></span>IntegerNode() <span class="overload">[2/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -259,7 +261,7 @@ Class Invariant</h1>
 </dl>
 <p>An <a class="el" href="../../d6/da6/classe57_1_1_integer_node.html" title="An E57 element encoding an integer value.">IntegerNode</a> stores an integer value, and a lower and upper bound. The <a class="el" href="../../d6/da6/classe57_1_1_integer_node.html" title="An E57 element encoding an integer value.">IntegerNode</a> class corresponds to the ASTM E57 standard Integer element. See the class discussion at bottom of <a class="el" href="../../d6/da6/classe57_1_1_integer_node.html" title="An E57 element encoding an integer value.">IntegerNode</a> page for more details.</p>
 <p>The <em class="arg">destImageFile</em> indicates which <a class="el" href="../../d6/d6f/classe57_1_1_image_file.html" title="An ASTM E57 3D format file object.">ImageFile</a> the <a class="el" href="../../d6/da6/classe57_1_1_integer_node.html" title="An E57 element encoding an integer value.">IntegerNode</a> will eventually be attached to. A node is attached to an <a class="el" href="../../d6/d6f/classe57_1_1_image_file.html" title="An ASTM E57 3D format file object.">ImageFile</a> by adding it underneath the predefined root of the <a class="el" href="../../d6/d6f/classe57_1_1_image_file.html" title="An ASTM E57 3D format file object.">ImageFile</a> (gotten from <a class="el" href="../../d6/d6f/classe57_1_1_image_file.html#a02d6566b4dc1189e9efeb6ca04355d60" title="Get the pre-established root StructureNode of the E57 ImageFile.">ImageFile::root</a>). It is not an error to fail to attach the <a class="el" href="../../d6/da6/classe57_1_1_integer_node.html" title="An E57 element encoding an integer value.">IntegerNode</a> to the <em class="arg">destImageFile</em>. It is an error to attempt to attach the <a class="el" href="../../d6/da6/classe57_1_1_integer_node.html" title="An E57 element encoding an integer value.">IntegerNode</a> to a different <a class="el" href="../../d6/d6f/classe57_1_1_image_file.html" title="An ASTM E57 3D format file object.">ImageFile</a>.</p>
-<dl class="section warning"><dt>Warning</dt><dd>It is an error to give an <em class="arg">value</em> outside the <em class="arg">minimum</em> / <em class="arg">maximum</em> bounds, even if the <a class="el" href="../../d6/da6/classe57_1_1_integer_node.html" title="An E57 element encoding an integer value.">IntegerNode</a> is destined to be used in a <a class="el" href="../../dc/d3e/classe57_1_1_compressed_vector_node.html" title="An E57 element containing ordered vector of child nodes, stored in an efficient binary format.">CompressedVectorNode</a> prototype (where the <em class="arg">value</em> will be ignored). If the <a class="el" href="../../d6/da6/classe57_1_1_integer_node.html" title="An E57 element encoding an integer value.">IntegerNode</a> is to be used in a prototype, it is recommended to specify a <em class="arg">value</em> = 0 if 0 is within bounds, or a <em class="arg">value</em> = <em class="arg">minimum</em> if 0 is not within bounds.</dd></dl>
+<dl class="section warning"><dt>Warning</dt><dd>It is an error to give an <em class="arg">value</em> outside the <em class="arg">minimum</em> / <em class="arg">maximum</em> bounds, even if the <a class="el" href="../../d6/da6/classe57_1_1_integer_node.html" title="An E57 element encoding an integer value.">IntegerNode</a> is destined to be used in a <a class="el" href="../../dc/d3e/classe57_1_1_compressed_vector_node.html" title="An E57 element containing ordered vector of child nodes, stored in an efficient binary format.">CompressedVectorNode</a> prototype (where the <em class="arg">value</em> will be ignored). If the <a class="el" href="../../d6/da6/classe57_1_1_integer_node.html" title="An E57 element encoding an integer value.">IntegerNode</a> is to be used in a prototype, it is recommended to to use the constructor which does not take a value parameter.</dd></dl>
 <dl class="section pre"><dt>Precondition</dt><dd>The <em class="arg">destImageFile</em> must be open (i.e. destImageFile.isOpen() must be true). </dd>
 <dd>
 The <em class="arg">destImageFile</em> must have been opened in write mode (i.e. destImageFile.isWritable() must be true). </dd>
@@ -279,8 +281,74 @@ minimum &lt;= value &lt;= maximum</dd></dl>
 
 </div>
 </div>
+<a id="a8f6e2f0ee16d620e0aa385d6acbcf4b9" name="a8f6e2f0ee16d620e0aa385d6acbcf4b9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8f6e2f0ee16d620e0aa385d6acbcf4b9">&#9670;&#160;</a></span>IntegerNode() <span class="overload">[3/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">IntegerNode::IntegerNode </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>ignoredSignatureBreaker</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d6/d6f/classe57_1_1_image_file.html">ImageFile</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>destImageFile</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64_t</td>          <td class="paramname"><span class="paramname"><em>minimum</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64_t</td>          <td class="paramname"><span class="paramname"><em>maximum</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel explicit">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Create an E57 element for storing a integer element in a <a class="el" href="../../dc/d3e/classe57_1_1_compressed_vector_node.html" title="An E57 element containing ordered vector of child nodes, stored in an efficient binary format.">CompressedVectorNode</a> prototype. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">ignoredSignatureBreaker</td><td>Because the main constructor has all default arguments, we need to change the signature of this one. This value is ignored. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">destImageFile</td><td>The <a class="el" href="../../d6/d6f/classe57_1_1_image_file.html" title="An ASTM E57 3D format file object.">ImageFile</a> where the new node will eventually be stored. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">minimum</td><td>The smallest value that the element may take. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">maximum</td><td>The largest value that the element may take.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>An <a class="el" href="../../d6/da6/classe57_1_1_integer_node.html" title="An E57 element encoding an integer value.">IntegerNode</a> stores an integer value, and a lower and upper bound. In the prototype node, the value is left as the default value of 0. The <a class="el" href="../../d6/da6/classe57_1_1_integer_node.html" title="An E57 element encoding an integer value.">IntegerNode</a> class corresponds to the ASTM E57 standard Integer element. See the class discussion at bottom of <a class="el" href="../../d6/da6/classe57_1_1_integer_node.html" title="An E57 element encoding an integer value.">IntegerNode</a> page for more details.</p>
+<p>The <em class="arg">destImageFile</em> indicates which <a class="el" href="../../d6/d6f/classe57_1_1_image_file.html" title="An ASTM E57 3D format file object.">ImageFile</a> the <a class="el" href="../../d6/da6/classe57_1_1_integer_node.html" title="An E57 element encoding an integer value.">IntegerNode</a> will eventually be attached to. A node is attached to an <a class="el" href="../../d6/d6f/classe57_1_1_image_file.html" title="An ASTM E57 3D format file object.">ImageFile</a> by adding it underneath the predefined root of the <a class="el" href="../../d6/d6f/classe57_1_1_image_file.html" title="An ASTM E57 3D format file object.">ImageFile</a> (gotten from <a class="el" href="../../d6/d6f/classe57_1_1_image_file.html#a02d6566b4dc1189e9efeb6ca04355d60" title="Get the pre-established root StructureNode of the E57 ImageFile.">ImageFile::root</a>). It is not an error to fail to attach the <a class="el" href="../../d6/da6/classe57_1_1_integer_node.html" title="An E57 element encoding an integer value.">IntegerNode</a> to the <em class="arg">destImageFile</em>. It is an error to attempt to attach the <a class="el" href="../../d6/da6/classe57_1_1_integer_node.html" title="An E57 element encoding an integer value.">IntegerNode</a> to a different <a class="el" href="../../d6/d6f/classe57_1_1_image_file.html" title="An ASTM E57 3D format file object.">ImageFile</a>.</p>
+<p>This version of the constructor is intended to be used when creating a <a class="el" href="../../dc/d3e/classe57_1_1_compressed_vector_node.html" title="An E57 element containing ordered vector of child nodes, stored in an efficient binary format.">CompressedVectorNode</a> prototype node. It differs from the other constructors in that it does not take a value parameter, so it does not check bounds. This avoids an <a class="el" href="../../dc/d1c/namespacee57.html#a77d3e5c151623b81b466776db16d94e4a49ae2a3898e3ed39f9249413996da835" title="element value out of min/max bounds">ErrorValueOutOfBounds</a> exception when the minimum value passed in is greater than 0.</p>
+<dl class="section pre"><dt>Precondition</dt><dd>The <em class="arg">destImageFile</em> must be open (i.e. destImageFile.isOpen() must be true). </dd>
+<dd>
+The <em class="arg">destImageFile</em> must have been opened in write mode (i.e. destImageFile.isWritable() must be true).</dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="../../dc/d1c/namespacee57.html#a77d3e5c151623b81b466776db16d94e4a516dfe2d6c099fc5b5fbc61b87a5f4ca" title="bad API function argument provided by user">ErrorBadAPIArgument</a></td><td>(n/c) </td></tr>
+    <tr><td class="paramname"><a class="el" href="../../dc/d1c/namespacee57.html#a77d3e5c151623b81b466776db16d94e4a8665f887fde1aa59ae0043db50c14299" title="destImageFile is no longer open">ErrorImageFileNotOpen</a></td><td>(n/c) </td></tr>
+    <tr><td class="paramname"><a class="el" href="../../dc/d1c/namespacee57.html#a77d3e5c151623b81b466776db16d94e4a060bb971a16c49b2d49be47af6206147" title="can&#39;t modify read only file">ErrorFileReadOnly</a></td><td>(n/c) </td></tr>
+    <tr><td class="paramname"><a class="el" href="../../dc/d1c/namespacee57.html#a77d3e5c151623b81b466776db16d94e4aab30d5fa82446b3c27ed34d33919b5e1" title="An unrecoverable inconsistent internal state was detected.">ErrorInternal</a></td><td>All objects in undocumented state</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="../../d8/d52/classe57_1_1_node.html" title="Generic handle to any of the 8 types of E57 element objects.">Node</a>, <a class="el" href="../../dc/d3e/classe57_1_1_compressed_vector_node.html" title="An E57 element containing ordered vector of child nodes, stored in an efficient binary format.">CompressedVectorNode</a>, <a class="el" href="../../dc/d3e/classe57_1_1_compressed_vector_node.html#a405ea96c9d08491a571b73ba14a16972" title="Get the prototype tree that describes the types in the record.">CompressedVectorNode::prototype</a> </dd></dl>
+
+</div>
+</div>
 <a id="a23928f7a86c03733627d6e8b86e21945" name="a23928f7a86c03733627d6e8b86e21945"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a23928f7a86c03733627d6e8b86e21945">&#9670;&#160;</a></span>IntegerNode() <span class="overload">[3/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a23928f7a86c03733627d6e8b86e21945">&#9670;&#160;</a></span>IntegerNode() <span class="overload">[4/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">

@@ -2,6 +2,7 @@ var classe57_1_1_float_node =
 [
     [ "FloatNode", "dd/d6c/classe57_1_1_float_node.html#a61521a543c53e53ae5fd8f1ac0e1c679", null ],
     [ "FloatNode", "dd/d6c/classe57_1_1_float_node.html#a8f7c303cf23a11394be4ace3e94a0a68", null ],
+    [ "FloatNode", "dd/d6c/classe57_1_1_float_node.html#a67ce8971a8c1a1ef6713ddcc1691679c", null ],
     [ "FloatNode", "dd/d6c/classe57_1_1_float_node.html#a1b78119f02f548334dcaae09ee6b7bd0", null ],
     [ "checkInvariant", "dd/d6c/classe57_1_1_float_node.html#acdf4617e07488bbd970a1c27a820da31", null ],
     [ "destImageFile", "dd/d6c/classe57_1_1_float_node.html#a96270c5b443abe79851f28b3b53029d6", null ],
